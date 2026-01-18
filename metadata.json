@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Edu-Track CBE Pro",
+  "description": "A comprehensive Junior School (Grade 7-9) Fees Management System with AI-powered insights, automated reminders, and detailed financial reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
